@@ -1,3 +1,39 @@
+# Changes version 0.6
+
+### Sound Effects
+- Add sound effects to your listening: press Ctrl+Shift+Z to open the Sound Effects page, with Reverb, Delay (separate left and right times, or Ping-pong delay), Chorus, and Flanger. Every change is heard right away, Cancel takes your changes back, and Reset turns all effects off. Like the equalizer, effects are remembered separately for each book, each podcast, your music library, and each Explorer slot.
+- Press Ctrl+Z to turn the sound effects off and back on as they were set. The player now announces "Effects enabled" or "Effects disabled".
+- Mono audio files now play as stereo so stereo effects such as reverb and ping-pong delay are heard in stereo on them too. Checking Mono in the Equalizer still keeps the output mono.
+
+### Keyboard Shortcuts & Input Help
+- Change any shortcut key: press Ctrl+., or choose Keyboard Shortcuts in the Settings menu, to see every action with its key. Press Enter to assign a new key, Delete to clear it, or open the context menu to restore its default. Actions that use number keys keep their numbers and let you change their Ctrl, Alt, or Shift keys. Menus always show your keys as you set them, and Restore All Default Keys puts everything back.
+- Set global shortcut keys for playback controls: on the Keyboard Shortcuts page, press Shift+Enter on a playback control action (such as play/pause, next/previous, volume, seeking, speed, repeat, shuffle, or hearing the time or name) to give it a global key that works even while you are in another program. Global keys must include Ctrl, Alt, or Shift, and Shift+Delete clears them.
+- Input Help: press Ctrl+Shift+F1 to turn Input Help on. While it is on, pressing any main-window shortcut that works in the current mode announces what it does without running it, following any changes you made in Keyboard Shortcuts. Keys with no action in the current mode stay silent. Press Ctrl+Shift+F1 (or your assigned key) or Escape to turn it off.
+
+### File Info & Speech
+- Press / in any mode to hear details about the file playing: its name, extension, elapsed and total time, remaining time, percent played, and its position in its list. Press Ctrl+/ to choose, for each mode, which items are spoken and in what order (move items with Alt+Up and Alt+Down). When the extension comes right after the name, they are read together as the file name. Remaining time takes playback speed into account when "Remaining Time Based on Playback Speed" is on.
+- Press P in Music Mode to hear how far into the current track you are as a percentage, just like in Book, Podcast, and Explorer Modes.
+- Pressing Ctrl+C in any list, tree, or file browser now announces what was copied to the clipboard.
+
+### Playback
+- Pressing Z now toggles between normal speed (1.0) and the last non-normal speed you used, instead of only resetting to 1.0. Your last speed is remembered separately for each book, podcast, music library, and Explorer slot, even after restarting the player.
+- Keep Windows awake while listening: in the Sleep Timer dialog (Ctrl+S), two new check boxes let you prevent Windows from going to sleep and prevent the screen from turning off whenever audio is playing in any mode or Explorer slot. Both are off by default, work independently, and stay available even when the Sleep Timer itself is disabled; as soon as playback pauses or stops, Windows returns to its normal power settings.
+
+### Explorer Mode
+- Choose what a playing slot does when you switch to another slot: in the Explorer tab of Ctrl+Y, set it to keep playing (the default), pause, or pause only if the slot you move to has a file in it (the master slot counts as empty).
+- Delete local audio files directly in Explorer Mode: press Delete to move a file to the Recycle Bin, or Shift+Delete to delete it permanently, both after confirmation. This works in the main window for the active slot's file, in Browse Folder (Ctrl+T), and in search results (Ctrl+O). Folders and online streams are not deleted, and any slot holding the deleted file releases it and moves to the next file of its list.
+- Entering the path of a local audio file in Open Stream (Ctrl+A) now opens it just like Browse Folder (Ctrl+T), bringing along the other audio files in its folder so PageUp and PageDown move between tracks.
+- When files are added, deleted, or renamed in a slot's folder while the player is running, the slot's file list updates live in place without rescanning the whole folder.
+
+### Program
+- Make Portable Copy: in an installed copy of Blue Wave Player, choose Make Portable Copy in the Program menu to copy the program, your library, settings, and search index into any folder (such as a USB drive), with a progress bar and an option to copy your downloaded podcast episodes as well.
+
+### Fixes
+- Ctrl+I (Equalizer) in Podcast and Music Modes, N (next track or episode name) in Book and Podcast Modes, and Ctrl+K (Categories) in Book and Podcast Modes work again.
+- In Explorer Mode, a slot's equalizer settings now stay active for every file it plays instead of resetting to flat on the next track until the equalizer page was opened again.
+- Seeking backwards across tracks in Explorer, Music, and Podcast Modes now lands near the end of the previous file instead of jumping to its beginning.
+- Error logs now record the real Windows version and build and use Gregorian dates.
+
 # Changes version 0.5
 
 ### Setup (New)

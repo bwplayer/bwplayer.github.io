@@ -1,9 +1,9 @@
 ﻿{
-    "Version":  "0.5",
+    "Version":  "0.6",
     "Url":  "https://github.com/bwplayer/bwplayer.github.io/raw/refs/heads/main/BWP.zip",
     "UpdaterUrl":  "https://github.com/bwplayer/bwplayer.github.io/raw/refs/heads/main/updator.exe",
     "ChangelogUrl":  "https://github.com/bwplayer/bwplayer.github.io/raw/refs/heads/main/changelog.txt",
-    "Sha256":  "4dd28e2cb22a0637bca1626d00936b0afceb3c094fdd644aedd1a6643b29c67e",
-    "SetupUrl":  "https://github.com/bwplayer/bwplayer.github.io/raw/refs/heads/main/Blue%20Wave%20Player%20v0.5%20Setup.exe",
-    "SetupSha256":  "e9e8de77b5a5a1fd0044541fd96a947fbecd9c897fd7ffbdcccbb6009176a9f4"
+    "Sha256":  "2b51e121a4771439c4b1e24196526cfdc70a6b287bab1e8e57c56e7d71e540cb",
+    "SetupUrl":  "https://github.com/bwplayer/bwplayer.github.io/raw/refs/heads/main/Blue%20Wave%20Player%20v0.6%20Setup.exe",
+    "SetupSha256":  "5848a6b871706192365e16907eec5d32ab582be6da90e1301c2a64bf08c6f83b"
 }
